@@ -1,7 +1,7 @@
-![Wireshark](https://img.shields.io/badge/Tool-Wireshark-blue?style=for-the-badge&logo=wireshark)
-![Focus](https://img.shields.io/badge/Focus-Network_Traffic_Analysis-green?style=for-the-badge)
-![Environment](https://img.shields.io/badge/Lab-VirtualBox-orange?style=for-the-badge&logo=virtualbox)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+[Wireshark](https://img.shields.io/badge/Tool-Wireshark-blue?style=for-the-badge&logo=wireshark)
+[Focus](https://img.shields.io/badge/Focus-Network_Traffic_Analysis-green?style=for-the-badge)
+[Environment](https://img.shields.io/badge/Lab-VirtualBox-orange?style=for-the-badge&logo=virtualbox)
+[Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 # Network Traffic Analysis & Inspection using Wireshark
 
